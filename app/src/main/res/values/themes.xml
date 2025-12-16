@@ -1,0 +1,14 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.MyFoodApp" parent="Theme.Material3.DayNight">
+        <!-- Customize your theme here. -->
+    </style>
+
+    <style name="Theme.MyFoodApp" parent="Base.Theme.MyFoodApp" />
+
+    <!-- RatingBar Style - यह नई लाइन जोड़ें -->
+    <style name="RatingBar" parent="Theme.AppCompat">
+        <item name="colorControlNormal">#E0E0E0</item>
+        <item name="colorControlActivated">#FFC107</item>
+    </style>
+</resources>
